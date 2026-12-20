@@ -4,7 +4,7 @@
 About 22 cookies
 
 ## Ingredients:
-* 2/3 cup granulated sugar
+* 1/2 cup granulated sugar
 * 3 teaspoons grated orange zest
 * 2 ¼ cups unbleached all-purpose flour (11 1/4 ounces)
 * 1 teaspoon baking soda
@@ -26,7 +26,7 @@ Measure the molasses in a liquid measuring cup. If you find that the dough stick
 
 Adjust oven rack to middle position and heat oven to **375 degrees**. Line 2 baking sheets with parchment paper (or not).
 
-In workbowl of food processor, process **1/3 cup sugar** and **2 teaspoons orange zest** until pale orange, about 10 seconds; transfer sugar to 8- or 9-inch cake pan and set aside.
+In workbowl of food processor, process **1/6 cup sugar** and **2 teaspoons orange zest** until pale orange, about 10 seconds; transfer sugar to 8- or 9-inch cake pan and set aside.
 
 Whisk flour, baking soda, spices, and salt in medium bowl until thoroughly combined; set aside.
 
